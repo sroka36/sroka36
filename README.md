@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Sroka36
 
-- 🔭 I’m currently working on [advanced-dietario](https://github.com/sroka36/advanced_dietario).
+- 🔭 I’m currently working on [advanced-dietario](https://github.com/sroka36/advanced_dietario) and [wiktionary-crawler](https://github.com/sroka36/wiktionary-crawler).
 - ⛩️ I’m currently **studying abroad in Japan**.
 - 🌌 I have a deep interest in **Astronomy**, **Linguistics**, and **History**.
 - 💻 I love **Coding** and building new things.
